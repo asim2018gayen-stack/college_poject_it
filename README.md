@@ -24,7 +24,7 @@ A Python-based application designed to track stock market information.
 - Track stock prices.
 - Calculate the percentage of the price fluctuation.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3
 - Python Dictionaries
@@ -34,7 +34,7 @@ A Python-based application designed to track stock market information.
 - Functions
 - Basic Data Handling
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 college_poject_it/
